@@ -1,0 +1,491 @@
+{
+  "namaKoperasi": "Koperasi Desa Merah Putih Desa Manonjaya",
+  "desa": "Desa Manonjaya",
+  "kecamatan": "Kecamatan Manonjaya",
+  "kabupaten": "Kabupaten Tasikmalaya",
+  "provinsi": "Jawa Barat",
+  "alamatLengkap": "Jl. Raya Manonjaya No. 45, Desa Manonjaya, Kec. Manonjaya, Kab. Tasikmalaya, Jawa Barat 46197",
+  "teleponWA": "6281234567890",
+  "email": "info@koperasimanonjaya.id",
+  "jamOperasional": "Senin - Jumat: 08.00 - 16.00 WIB | Sabtu: 08.00 - 13.00 WIB",
+  "googleMapsEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.067341071064!2d108.28828557457788!3d-7.346332192662243!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6f51f49fa8178d%3A0xb35a09e0fa95d512!2sManonjaya%2C%20Tasikmalaya%20Regency%2C%20West%20Java!5e0!3m2!1sen!2sid!4v1700000000000!5m2!1sen!2sid",
+  "sosialMedia": {
+    "facebook": "https://facebook.com/koperasimanonjaya",
+    "instagram": "https://instagram.com/koperasi_merahputih_manonjaya",
+    "youtube": "https://youtube.com/@koperasimanonjaya",
+    "tiktok": "https://tiktok.com/@koperasi.manonjaya"
+  },
+  "sejarah": "Koperasi Desa Merah Putih Desa Manonjaya didirikan atas inisiatif tokoh masyarakat, pengusaha UMKM, dan pemerintah desa Manonjaya sebagai wadah konsolidasi ekonomi kerakyatan. Berawal dari gerakan gotong royong warga desa untuk mengelola hasil pertanian dan perkebunan lokal—khususnya Salak Manonjaya yang melegenda—koperasi kini berkembang menjadi lembaga ekonomi desa modern yang menaungi ratusan anggota, unit usaha sembako, simpan pinjam, serta pemodelan pemasaran produk UMKM lokal secara terintegrasi.",
+  "visi": "Tewujudnya Koperasi Desa Merah Putih Manonjaya yang Mandiri, Akuntabel, dan Sejahtera Berbasis Potensi Lokal dan Inovasi Digital.",
+  "misi": [
+    "Meningkatkan kesejahteraan ekonomi seluruh anggota melalui pelayanan usaha yang adil, transparan, dan profesional.",
+    "Mengembangkan potensi buah Salak Manonjaya, komoditas pertanian, dan UMKM lokal agar memiliki daya saing tinggi.",
+    "Memfasilitasi permodalan usaha rakyat yang terjangkau, amanah, dan terintegrasi secara gotong royong.",
+    "Memperluas akses pemasaran digital produk-produk unggulan Desa Manonjaya ke tingkat regional dan nasional.",
+    "Membangun kemitraan strategis dengan pemerintah, investor, serta lembaga keuangan untuk pemberdayaan masyarakat desa."
+  ],
+  "nilaiNilai": [
+    {
+      "judul": "Gotong Royong",
+      "deskripsi": "Mengutamakan kebersamaan dan persatuan demi kemajuan seluruh lapisan masyarakat desa.",
+      "ikon": "Users"
+    },
+    {
+      "judul": "Transparansi",
+      "deskripsi": "Pengelolaan keuangan dan unit usaha yang terbuka, dapat dipertanggungjawabkan, serta dapat diakses anggota.",
+      "ikon": "ShieldCheck"
+    },
+    {
+      "judul": "Inovasi & Digital",
+      "deskripsi": "Beradaptasi dengan teknologi terkini untuk mempermudah transaksi, pemasaran, dan layanan pendaftaran.",
+      "ikon": "Zap"
+    },
+    {
+      "judul": "Kesejahteraan Bersama",
+      "deskripsi": "Seluruh keuntungan dan Sisa Hasil Usaha (SHU) didistribusikan secara adil untuk kemakmuran warga.",
+      "ikon": "TrendingUp"
+    }
+  ],
+  "statistik": {
+    "jumlahAnggota": 542,
+    "produkUnggulan": 38,
+    "umkmMitra": 85,
+    "programAktif": 12
+  },
+  "pengurus": [
+    {
+      "id": "p1",
+      "nama": "Drs. H. Maman Abdurrahman",
+      "jabatan": "Ketua Koperasi",
+      "foto": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80",
+      "deskripsi": "Pengalaman 15 tahun mengabdi di bidang pemberdayaan masyarakat dan ekonomi pedesaan di Tasikmalaya.",
+      "telepon": "+6281234567801"
+    },
+    {
+      "id": "p2",
+      "nama": "Asep Rohmat, S.E.",
+      "jabatan": "Sekretaris Koperasi",
+      "foto": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80",
+      "deskripsi": "Fokus pada tata kelola administrasi digital, keanggotaan, dan efisiensi komunikasi operasional.",
+      "telepon": "+6281234567802"
+    },
+    {
+      "id": "p3",
+      "nama": "Ibu Nining Ratnasari, S.Ak.",
+      "jabatan": "Bendahara Koperasi",
+      "foto": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80",
+      "deskripsi": "Ahli akuntansi keuangan syariah dan pengelolaan arus kas unit simpan pinjam serta ritel desa.",
+      "telepon": "+6281234567803"
+    },
+    {
+      "id": "p4",
+      "nama": "Dedi Supriadi, M.Si.",
+      "jabatan": "Ketua Pengawas",
+      "foto": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=400&q=80",
+      "deskripsi": "Menjaga kepatuhan aturan koperasi, audit berkala, dan perlindungan hak-hak seluruh anggota.",
+      "telepon": "+6281234567804"
+    },
+    {
+      "id": "p5",
+      "nama": "Rahmat Hidayat, S.P.",
+      "jabatan": "Manajer Usaha & Kemitraan UMKM",
+      "foto": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80",
+      "deskripsi": "Bertanggung jawab atas distribusi produk lokal, pemasaran online, dan pembinaan klaster UMKM.",
+      "telepon": "+6281234567805"
+    }
+  ],
+  "potensiDesa": [
+    {
+      "id": "pot1",
+      "kategori": "Perkebunan",
+      "judul": "Kebun Salak Manonjaya Legend",
+      "deskripsiSingkat": "Komoditas buah khas Manonjaya yang manis, renyah, dan memiliki cita rasa otentik yang terkenal di Jawa Barat.",
+      "deskripsiLengkap": "Desa Manonjaya memiliki ratusan hektar perkebunan buah salak yang dibudidayakan secara organik oleh para petani lokal. Buah Salak Manonjaya terkenal dengan tekstur garing, kadar air seimbang, dan aroma manis alami. Koperasi membantu pemasaran langsung dari kebun tanpa tengkulak.",
+      "foto": "https://images.unsplash.com/photo-1618160702438-9b02ab6515c9?auto=format&fit=crop&w=800&q=80",
+      "lokasi": "Kampung Salak, Desa Manonjaya",
+      "kontakPerson": "+6281234567890"
+    },
+    {
+      "id": "pot2",
+      "kategori": "Pertanian",
+      "judul": "Pertanian Padi Organik & Pangan Segar",
+      "deskripsiSingkat": "Hamparan sawah produktif seluas 450 hektar dengan varietas padi lokal berkualitas prima dan sistem irigasi alami.",
+      "deskripsiLengkap": "Sektor pertanian padi menjadi tulang punggung ketahanan pangan warga Desa Manonjaya. Dengan pengelolaan beras organik melalui koperasi, petani mendapatkan jaminan harga jual terstandar dan ketersediaan bibit unggul.",
+      "foto": "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=800&q=80",
+      "lokasi": "Sawah Cikopo, Desa Manonjaya"
+    },
+    {
+      "id": "pot3",
+      "kategori": "Wisata",
+      "judul": "Wisata Sejarah Masjid Agung & Cagar Budaya",
+      "deskripsiSingkat": "Warisan sejarah bersejarah Abad ke-19 bernilai arsitektur unik Sunda-Klasik di pusat alun-alun Manonjaya.",
+      "deskripsiLengkap": "Masjid Agung Manonjaya yang dibangun tahun 1832 merupakan ikon kebanggaan masyarakat Tasikmalaya. Kompleks alun-alun menjadi destinasi wisata religi, budaya, dan culinary walk yang menggerakkan ekonomi pedagang kecil desa.",
+      "foto": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80",
+      "lokasi": "Pusat Alun-alun Desa Manonjaya"
+    },
+    {
+      "id": "pot4",
+      "kategori": "UMKM",
+      "judul": "Sentra Kerajinan Anyaman Bambu & Batik",
+      "deskripsiSingkat": "Pengrajin terampil menghasilkan aneka tas, cenderamata bambu, dan kain batik tulis motif lokal khas Tasik.",
+      "deskripsiLengkap": "Klaster UMKM kerajinan tangan Manonjaya memanfaatkan bambu lokal dan pewarna alami untuk menghasilkan tas eksklusif, kap lampu, perkakas rumah tangga, serta motif Batik khas Tasikmalaya yang bernilai seni tinggi.",
+      "foto": "https://images.unsplash.com/photo-1606744837616-56c9a5c6a6eb?auto=format&fit=crop&w=800&q=80",
+      "lokasi": "Dusun Babakan, Desa Manonjaya"
+    },
+    {
+      "id": "pot5",
+      "kategori": "Kuliner",
+      "judul": "Olahan Salak & Camilan Tradisional",
+      "deskripsiSingkat": "Inovasi olahan kuliner lokal seperti keripik salak, dodol salak, sirup manis, dan nasi liwet khas Sunda.",
+      "deskripsiLengkap": "Para ibu rumah tangga dan UMKM desa dipandu oleh unit usaha koperasi memproduksi aneka olahan pangan tahan lama dari buah salak seperti keripik, manisan, sirup, hingga sambal salak unik yang diminati wisatawan.",
+      "foto": "https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?auto=format&fit=crop&w=800&q=80",
+      "lokasi": "Rumah Produksi UMKM Koperasi"
+    },
+    {
+      "id": "pot6",
+      "kategori": "Peternakan",
+      "judul": "Peternakan Terpadu Sapi & Ayam Kampung",
+      "deskripsiSingkat": "Peternakan ramah lingkungan pengolah pakan mandiri, pupuk kasgot organik, dan penyedia susu/daging segar.",
+      "deskripsiLengkap": "Peternakan kelompok masyarakat desa mengintegrasikan budidaya sapi potong, ayam bertelur, serta pengolahan limbah menjadi pupuk kasgot berkualitas yang disalurkan kembali ke petani sayur dan salak.",
+      "foto": "https://images.unsplash.com/photo-1546445317-29f4545f9d52?auto=format&fit=crop&w=800&q=80",
+      "lokasi": "Kandang Kelompok Ternak Sukamaju"
+    }
+  ],
+  "produk": [
+    {
+      "id": "prd1",
+      "nama": "Salak Manonjaya Super Grade A (1 kg)",
+      "kategori": "Pertanian",
+      "harga": 15000,
+      "deskripsi": "Salak dipetik langsung dari kebun anggota koperasi Desa Manonjaya. Kualitas super garing, rasanya manis lezat tanpa rasa sepet.",
+      "stok": "Tersedia",
+      "foto": "https://images.unsplash.com/photo-1618160702438-9b02ab6515c9?auto=format&fit=crop&w=600&q=80",
+      "rating": 4.9,
+      "terjual": 1280
+    },
+    {
+      "id": "prd2",
+      "nama": "Beras Organik Pandan Wangi Desa Merah Putih (5 kg)",
+      "kategori": "Sembako",
+      "harga": 72000,
+      "deskripsi": "Beras wangi hasil panen sawah organik Desa Manonjaya. Bebas pestisida kimia, pulen, dan diproses secara higienis oleh koperasi.",
+      "stok": "Tersedia",
+      "foto": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=600&q=80",
+      "rating": 5.0,
+      "terjual": 2450
+    },
+    {
+      "id": "prd3",
+      "nama": "Minyak Goreng Sawit Koperasi 2 Liter",
+      "kategori": "Sembako",
+      "harga": 32000,
+      "deskripsi": "Minyak goreng kemasan subsidi koperasi untuk membantu pemenuhan kebutuhan dapur warga desa dengan harga terjangkau.",
+      "stok": "Tersedia",
+      "foto": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=600&q=80",
+      "rating": 4.8,
+      "terjual": 3100
+    },
+    {
+      "id": "prd4",
+      "nama": "Keripik Salak Manonjaya Crispy 150g",
+      "kategori": "Kuliner",
+      "harga": 22000,
+      "deskripsi": "Camilan khas unggulan olahan buah salak Manonjaya diproses dengan teknik vacuum frying sehingga nutrisi dan rasa asli terjaga.",
+      "stok": "Tersedia",
+      "foto": "https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?auto=format&fit=crop&w=600&q=80",
+      "rating": 4.9,
+      "terjual": 890
+    },
+    {
+      "id": "prd5",
+      "nama": "Tas Anyaman Bambu Premium Handmade",
+      "kategori": "Kerajinan",
+      "harga": 85000,
+      "deskripsi": "Tas etnik berbahan serat bambu Manonjaya pilihan dengan aksen lis kulit sintetis dan puring kain batik halus di bagian dalam.",
+      "stok": "Terbatas",
+      "foto": "https://images.unsplash.com/photo-1606744837616-56c9a5c6a6eb?auto=format&fit=crop&w=600&q=80",
+      "rating": 4.9,
+      "terjual": 340
+    },
+    {
+      "id": "prd6",
+      "nama": "Pupuk Organik Kasgot Bio-Super 10 kg",
+      "kategori": "Pertanian",
+      "harga": 35000,
+      "deskripsi": "Pupuk kasgot kaya mikroorganisme tanah untuk menyuburkan tanaman hortikultura, buah-buahan, serta tanaman hias.",
+      "stok": "Tersedia",
+      "foto": "https://images.unsplash.com/photo-1585314062340-f1a5a7c9328d?auto=format&fit=crop&w=600&q=80",
+      "rating": 4.8,
+      "terjual": 670
+    },
+    {
+      "id": "prd7",
+      "nama": "Batik Tulis Khas Manonjaya Motif Salak Sunda",
+      "kategori": "Kerajinan",
+      "harga": 245000,
+      "deskripsi": "Kain batik tulis halus buatan pengrajin lokal dengan motif daun salak dan ornamen khas Priangan Tasikmalaya (Panjang 2.2 meter).",
+      "stok": "Terbatas",
+      "foto": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=600&q=80",
+      "rating": 5.0,
+      "terjual": 120
+    },
+    {
+      "id": "prd8",
+      "nama": "Madu Hutan Murni Manonjaya 500 ml",
+      "kategori": "Kuliner",
+      "harga": 95000,
+      "deskripsi": "Madu asli hasil panen lebah liar perbukitan Manonjaya. Tanpa campuran gula, berkhasiat tinggi menjaga imunitas keluarga.",
+      "stok": "Tersedia",
+      "foto": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=600&q=80",
+      "rating": 4.9,
+      "terjual": 510
+    },
+    {
+      "id": "prd9",
+      "nama": "Sewa Alat Hand-Traktor & Cultivator Sawah",
+      "kategori": "Jasa",
+      "harga": 150000,
+      "deskripsi": "Layanan penyewaan traktor olah lahan beserta operator terlatih untuk mempercepat pengolahan sawah petani anggota.",
+      "stok": "Tersedia",
+      "foto": "https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=600&q=80",
+      "rating": 4.9,
+      "terjual": 190
+    }
+  ],
+  "artikel": [
+    {
+      "id": "art1",
+      "judul": "Rapat Anggota Tahunan (RAT) 2025: SHU Koperasi Desa Merah Putih Manonjaya Meningkat 25%",
+      "tanggal": "15 Mei 2026",
+      "kategori": "RAT & Berita Koperasi",
+      "penulis": "Asep Rohmat, S.E.",
+      "ringkasan": "RAT Koperasi Desa Merah Putih Desa Manonjaya sukses menetapkan pembagian Sisa Hasil Usaha (SHU) tumbuh pesat disertai peluncuran layanan transaksi digital.",
+      "kontenLengkap": "Rapat Anggota Tahunan (RAT) Koperasi Desa Merah Putih Desa Manonjaya tahun buku 2025 yang diselenggarakan di Gedung Serbaguna Desa Manonjaya berlangsung khidmat dan penuh antusiasme. Ketua Koperasi, Drs. H. Maman Abdurrahman, dalam sambutannya menyampaikan bahwa total aset koperasi tumbuh mencapai Rp 2,8 Miliar dengan pendapatan bersih unit usaha naik 25% dibanding tahun lalu. Kenaikan ini berkat sinergi pembeli lokal, penjualan sembako ritel, serta perluasan pemasaran Salak Manonjaya. Dalam RAT ini juga disepakati otomatisasi pendaftaran anggota baru lewat microsite resmi serta komitmen pengalokasian dana sosial untuk beasiswa anak petani setempat.",
+      "thumbnail": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80",
+      "tags": ["RAT", "SHU", "Koperasi Desa", "Ekonomi Desa"]
+    },
+    {
+      "id": "art2",
+      "judul": "Panen Raya Salak Manonjaya: Petani Mitra Koperasi Catat Kualitas Ekspor Super",
+      "tanggal": "02 Juni 2026",
+      "kategori": "Pertanian & Perkebunan",
+      "penulis": "Rahmat Hidayat, S.P.",
+      "ringkasan": "Musim panen salak tahun ini menghasilkan lebih dari 12 ton buah kualitas Grade A yang langsung dipasarkan koperasi ke swalayan dan pasar modern Jawa Barat.",
+      "kontenLengkap": "Musim panen raya perkebunan Salak Manonjaya kembali membawa senyum manis bagi puluhan petani di Desa Manonjaya. Melalui sistem pendampingan pupuk kasgot organik yang disalurkan oleh Koperasi Desa Merah Putih, rata-rata bobot dan kadar kemanisan buah salak meningkat drastis. Koperasi bertindak langsung sebagai penampung utama dengan menetapkan harga acuan adil di atas pasaran perantara. Hal ini memotong rantai distribusi yang selama ini merugikan petani.",
+      "thumbnail": "https://images.unsplash.com/photo-1618160702438-9b02ab6515c9?auto=format&fit=crop&w=800&q=80",
+      "tags": ["Salak Manonjaya", "Panen Raya", "Petani Desa", "Produk Lokal"]
+    },
+    {
+      "id": "art3",
+      "judul": "Pelatihan Digital Marketing & Packing Produk untuk 50 Pelaku UMKM Desa Manonjaya",
+      "tanggal": "20 Juni 2026",
+      "kategori": "Pelatihan UMKM",
+      "penulis": "Ibu Nining Ratnasari",
+      "ringkasan": "Koperasi Merah Putih bekerjasama dengan Dinas Koperasi Tasikmalaya mengadakan workshop kemasan food-grade dan pemasaran toko online.",
+      "kontenLengkap": "Guna memacu daya saing produk olahan desa di era digital, Koperasi Merah Putih Manonjaya menggelar pelatihan intensif sehari penuh. Sebanyak 50 pelaku UMKM perajin keripik, dodol salak, dan kerajinan bambu diajarkan teknik fotografi produk menggunakan HP, branding kemasan tahan lama, serta pembuatan akun penjualan resmi. Hasilnya, 15 produk UMKM kini resmi dikatalogkan di microsite e-commerce koperasi.",
+      "thumbnail": "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80",
+      "tags": ["UMKM", "Digital Marketing", "Pelatihan", "Tasikmalaya"]
+    },
+    {
+      "id": "art4",
+      "judul": "Inovasi Pinjaman Gotong Royong Bebas Riba Untuk Modal Kerja Petani & Pedagang",
+      "tanggal": "10 Juli 2026",
+      "kategori": "Program Koperasi",
+      "penulis": "Dedi Supriadi, M.Si.",
+      "ringkasan": "Unit simpan pinjam syariah koperasi meluncurkan akad bagi hasil ringan untuk perlindungan petani dari jebakan renternir.",
+      "kontenLengkap": "Sebagai wujud perlindungan terhadap kesejahteraan warga, Koperasi Desa Merah Putih memperkuat program simpan pinjam berkonsep gotong royong syariah. Anggota yang membutuhkan tambahan pupuk atau modal lapak dagang dapat mengajukan pinjaman dengan skema murabahah/bagi hasil yang ramah tanpa potongan tersembunyi. Program ini telah dimanfaatkan oleh lebih dari 180 anggota aktif.",
+      "thumbnail": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=800&q=80",
+      "tags": ["Simpan Pinjam", "Syariah", "Modal Usaha", "Gotong Royong"]
+    }
+  ],
+  "promo": [
+    {
+      "id": "prm1",
+      "judul": "Promo Tebar Berkah Sembako Murah Koperasi",
+      "banner": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=80",
+      "periode": "1 Agustus - 31 Agustus 2026",
+      "targetEndDate": "2026-08-31T23:59:59",
+      "deskripsi": "Dapatkan potongan harga langsung hingga 15% untuk setiap pembelian Beras Organik 5kg & Minyak Goreng Koperasi khusus anggota terdaftar.",
+      "kodePromo": "MERAHPUTIH15",
+      "syarat": [
+        "Khusus anggota resmi Koperasi Desa Merah Putih Manonjaya",
+        "Maksimal 2 paket sembako per akun anggota",
+        "Tunjukkan kartu anggota digital atau WA konfirmasi saat pengambilan"
+      ]
+    },
+    {
+      "id": "prm2",
+      "judul": "Paket Hemat Pertanian: Beli Pupuk Gratis Bibit Salak",
+      "banner": "https://images.unsplash.com/photo-1585314062340-f1a5a7c9328d?auto=format&fit=crop&w=1000&q=80",
+      "periode": "15 Juli - 15 Agustus 2026",
+      "targetEndDate": "2026-08-15T23:59:59",
+      "deskripsi": "Setiap pembelian 5 sak Pupuk Organik Kasgot 10kg, gratis 2 polibag Bibit Salak Manonjaya Super siap tanam.",
+      "kodePromo": "PANENSUPER",
+      "syarat": [
+        "Berlaku untuk seluruh petani dan warga Desa Manonjaya",
+        "Selama persediaan bibit unggul masih ada",
+        "Bisa diambil di Gudang Utama Koperasi"
+      ]
+    },
+    {
+      "id": "prm3",
+      "judul": "Gratis Biaya Pendaftaran Anggota Baru & Souvenir Kaos",
+      "banner": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=80",
+      "periode": "1 Juli - 31 Juli 2026",
+      "targetEndDate": "2026-07-31T23:59:59",
+      "deskripsi": "Daftar menjadi anggota resmi Koperasi Desa Merah Putih bulan ini secara online tanpa biaya pendaftaran admin dan dapatkan souvenir kaos terbatas.",
+      "kodePromo": "GABUNGMANONJAYA",
+      "syarat": [
+        "Warga berdomisili Desa Manonjaya (lampirkan KTP)",
+        "Membayar simpanan pokok Rp 50.000 (dapat dicicil)",
+        "Mengisi formulir pendaftaran online"
+      ]
+    }
+  ],
+  "testimoni": [
+    {
+      "id": "t1",
+      "nama": "H. Ahmad Subagja",
+      "profesi": "Petani Salak Manonjaya (Anggota sejak 2020)",
+      "foto": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
+      "isiText": "Sejak bergabung dengan Koperasi Merah Putih Manonjaya, hasil panen salak saya mendapat kepastian harga adil. Saya tidak lagi bingung memikirkan penadah nakal.",
+      "rating": 5
+    },
+    {
+      "id": "t2",
+      "nama": "Ibu Hj. Siti Nurjanah",
+      "profesi": "Pemilik UMKM Keripik Salak 'Berkah'",
+      "foto": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80",
+      "isiText": "Tambahan permodal usaha dari unit koperasi sangat membantu peningkatan kapasitas mesin kemasan usaha saya. Bunga sangat ringan dan bimbingannya tulus.",
+      "rating": 5
+    },
+    {
+      "id": "t3",
+      "nama": "Dede Kurniawan, S.Pd",
+      "profesi": "Guru & Tokoh Masyarakat Desa",
+      "foto": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80",
+      "isiText": "Koperasi Merah Putih Manonjaya benar-benar menjadi penggerak ekonomi desa yang transparan. Pembagian SHU tepat waktu dan programnya sangat dirasakan warga.",
+      "rating": 5
+    },
+    {
+      "id": "t4",
+      "nama": "Aep Saepulloh",
+      "profesi": "Peternak Ayam & Anggota Koperasi",
+      "foto": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80",
+      "isiText": "Pasokan pakan ternak dan konsentrat dari ritel koperasi selalu tersedia dengan harga miring. Sangat meringankan biaya operasional ternak harian.",
+      "rating": 5
+    }
+  ],
+  "galeri": [
+    {
+      "id": "g1",
+      "judul": "Suasana RAT Koperasi Desa Merah Putih Manonjaya",
+      "kategori": "RAT",
+      "foto": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80",
+      "tanggal": "15 Mei 2026",
+      "deskripsi": "Para anggota dan pengurus berdiskusi dalam Rapat Anggota Tahunan menetapkan program kerja 2026."
+    },
+    {
+      "id": "g2",
+      "judul": "Pelatihan Kemasan Produk UMKM Desa",
+      "kategori": "Pelatihan",
+      "foto": "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80",
+      "tanggal": "20 Juni 2026",
+      "deskripsi": "Pendampingan branding kemasan food-grade untuk perajin olahan salak dan keripik."
+    },
+    {
+      "id": "g3",
+      "judul": "Panen Raya Salak Manonjaya Bersama Petani",
+      "kategori": "Panen",
+      "foto": "https://images.unsplash.com/photo-1618160702438-9b02ab6515c9?auto=format&fit=crop&w=800&q=80",
+      "tanggal": "02 Juni 2026",
+      "deskripsi": "Penimbangan buah salak super hasil panen perkebunan rakyat Manonjaya."
+    },
+    {
+      "id": "g4",
+      "judul": "Bazar Produk Unggulan UMKM Koperasi",
+      "kategori": "UMKM",
+      "foto": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80",
+      "tanggal": "10 April 2026",
+      "deskripsi": "Pameran produk kerajinan anyaman bambu, batik Tasik, dan olahan kuliner lokal."
+    },
+    {
+      "id": "g5",
+      "judul": "Unit Ritel Toko Sembako Murah Koperasi",
+      "kategori": "Produk",
+      "foto": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80",
+      "tanggal": "05 Maret 2026",
+      "deskripsi": "Pelayanan stok beras organik dan bahan pokok berkualitas untuk warga desa."
+    },
+    {
+      "id": "g6",
+      "judul": "Kunjungan Kerja Kemitraan Dinas Koperasi",
+      "kategori": "Kegiatan",
+      "foto": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80",
+      "tanggal": "18 Februari 2026",
+      "deskripsi": "Diskusi penyaluran program bantuan permodalan dan fasilitas e-commerce desa."
+    }
+  ],
+  "faq": [
+    {
+      "id": "faq1",
+      "pertanyaan": "Apa itu Koperasi Desa Merah Putih Desa Manonjaya?",
+      "jawaban": "Koperasi Desa Merah Putih Desa Manonjaya adalah badan usaha koperasi milik warga Desa Manonjaya, Tasikmalaya yang bergerak di bidang pelayanan simpan pinjam syariah, pemasaran hasil pertanian (Salak Manonjaya), ritel sembako, dan pemberdayaan UMKM lokal.",
+      "kategori": "Umum"
+    },
+    {
+      "id": "faq2",
+      "pertanyaan": "Bagaimana cara mendaftar menjadi anggota Koperasi Merah Putih?",
+      "jawaban": "Masyarakat Desa Manonjaya dapat mendaftar secara online melalui tombol 'Gabung Menjadi Anggota' di website ini atau datang langsung ke Kantor Operasional Koperasi dengan membawa fotokopi KTP dan KK.",
+      "kategori": "Keanggotaan"
+    },
+    {
+      "id": "faq3",
+      "pertanyaan": "Berapa besaran Simpanan Pokok dan Simpanan Wajib anggota?",
+      "jawaban": "Simpanan Pokok sebesar Rp 50.000 (dibayarkan sekali saat pendaftaran) dan Simpanan Wajib sebesar Rp 10.000 per bulan. Seluruh simpanan menjadi tabungan modal milik anggota yang diperhitungkan dalam SHU tahunan.",
+      "kategori": "Keanggotaan"
+    },
+    {
+      "id": "faq4",
+      "pertanyaan": "Apa saja keuntungan utama menjadi anggota koperasi?",
+      "jawaban": "Anggota berhak memperoleh pembagian Sisa Hasil Usaha (SHU) tahunan, prioritas harga diskon sembako, akses permodalan usaha tanpa riba, pendampingan pemasaran produk, serta hak suara dalam RAT.",
+      "kategori": "Keanggotaan"
+    },
+    {
+      "id": "faq5",
+      "pertanyaan": "Bagaimana cara mengajukan pinjaman/modal usaha UMKM?",
+      "jawaban": "Anggota aktif yang telah terdaftar minimal 1 bulan dapat mengajukan permohonan modal usaha dengan mengisi formulir pengajuan pinjaman di kantor koperasi atau menghubungi admin WA. Tim pengawas akan melakukan verifikasi usaha ramah dan cepat.",
+      "kategori": "Pinjaman & Modal"
+    },
+    {
+      "id": "faq6",
+      "pertanyaan": "Apakah produk UMKM non-anggota bisa dijual melalui toko koperasi?",
+      "jawaban": "Koperasi memberikan kemudahan bagi seluruh pelaku UMKM Desa Manonjaya. Namun, pendaftaran menjadi anggota akan memberikan potongan margin komisi yang lebih menguntungkan serta prioritas promosi katalog.",
+      "kategori": "Produk & UMKM"
+    },
+    {
+      "id": "faq7",
+      "pertanyaan": "Bagaimana cara membeli Salak Manonjaya dan produk desa secara online?",
+      "jawaban": "Anda dapat memilih produk yang diinginkan di menu 'Produk', lalu klik tombol 'Hubungi Admin' atau 'Beli via WA'. Tim layanan koperasi akan memproses pesanan dan siap mengirimkan ke alamat Anda.",
+      "kategori": "Produk & UMKM"
+    },
+    {
+      "id": "faq8",
+      "pertanyaan": "Kapan pembagian Sisa Hasil Usaha (SHU) dilaksanakan?",
+      "jawaban": "Pembagian SHU dilaksanakan setiap tahun sekali setelah pelaksanaan Rapat Anggota Tahunan (RAT) secara transparan sesuai dengan besarnya kontribusi simpanan dan transaksi anggota.",
+      "kategori": "Keuangan"
+    },
+    {
+      "id": "faq9",
+      "pertanyaan": "Dimana alamat lokasi kantor operasional Koperasi Merah Putih Manonjaya?",
+      "jawaban": "Kantor Koperasi berlokasi di Jl. Raya Manonjaya No. 45, Desa Manonjaya, Kecamatan Manonjaya, Kabupaten Tasikmalaya, Jawa Barat (Dekat kompleks Alun-alun / Masjid Agung Manonjaya).",
+      "kategori": "Lokasi & Layanan"
+    },
+    {
+      "id": "faq10",
+      "pertanyaan": "Berapa jam operasional pelayanan kantor koperasi?",
+      "jawaban": "Pelayanan kantor buka setiap hari Senin s/d Jumat pukul 08.00 - 16.00 WIB, dan Sabtu pukul 08.00 - 13.00 WIB. Hari Minggu dan libur nasional kantor tutup, namun pemesanan produk via WhatsApp tetap dilayani.",
+      "kategori": "Lokasi & Layanan"
+    }
+  ]
+}

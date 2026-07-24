@@ -1,0 +1,6 @@
+{
+  "name": "Koperasi Desa Merah Putih Manonjaya",
+  "description": "Microsite resmi Koperasi Desa Merah Putih Desa Manonjaya - Membangun Ekonomi Desa Bersama, Mewujudkan Kesejahteraan Anggota",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
